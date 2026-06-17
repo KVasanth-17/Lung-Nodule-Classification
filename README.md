@@ -1,4 +1,4 @@
-# Lung Nodule Classification Using 5-Fold Cross Validation and Deep Learning
+# Lung Nodule Classification 
 
 ## Project Overview
 
